@@ -64,7 +64,7 @@ Tempoは、分散トレーシングデータ（トレースID、スパン）を�
 
 *   **OTLP (OpenTelemetry Protocol):** gRPC経由で `0.0.0.0:4317` からトレースデータを受け付けます。
 
-**<0xF0><0x9F><0x97><0x83>️ ストレージと処理 (Storage & Processing):**
+** ストレージと処理 (Storage & Processing):**
 
 *   **トレースデータ (Trace):** ローカルファイルシステム (`local`) にブロックを保存し、WAL（Write Ahead Log）を使用します。
 *   **プロセッサ (Processor):**
